@@ -1,19 +1,36 @@
 # Game playtests
 
-Early test builds of games in progress. All art and sound are placeholders. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
+Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-The links always give the **newest build**.
+**Current build: 2026-12-27** (version `2026.12.27` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
-| **Slime Line** | First-person fish-packing: clear a mountain of fish, sort, gut, pack, ship. Fish stick to your face. | 1–4, online co-op | [SlimeLine.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/SlimeLine.zip) |
+| **Packed to the Gills** *(was Slime Line)* | First-person fish-packing: clear a mountain of a million fish with ever sillier tools, staff and robots. Fish stick to your face. | 1–4, online co-op | [PackedToTheGills.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/PackedToTheGills.zip) |
 | **Pot Luck** | Crab-fishing comedy on a rolling deck: ropes, pots, storms and going overboard. | 1–4, online co-op | [PotLuck.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/PotLuck.zip) |
 | **Sinking Ship** | Keep a goofy cartoon ocean liner afloat: leaks, fires, krakens, icebergs. | 1–6, online co-op | [SinkingShip.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/SinkingShip.zip) |
-| **Flail Street** | Inflatable tube guys run rival shops. Flail your arms to do the moves customers ask for. | 1–2 on one PC (gamepads) | [FlailStreet.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/FlailStreet.zip) |
+| **Flail Street** | Inflatable tube guys run rival shops. Flail your arms to do the moves customers ask for. | 1–2 on one PC | [FlailStreet.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/FlailStreet.zip) |
 | **Magic School Manager** | Build and run a wizarding university. Students graduate and their kids come back. | 1 | [MagicSchool.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/MagicSchool.zip) |
 | **Driftport** | Run a space station colony: factions, unique crew, invasions. | 1 | [Driftport.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Driftport.zip) |
 | **Lanternfall** | Fall through a dark cave with a lantern that's running out. Made for phones, works with a mouse. | 1 | [Lanternfall.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Lanternfall.zip) |
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
+
+## What's new in 2026-12-27
+**Every game:** Low, Medium and High graphics, a sharpness setting, a frame rate cap, changeable keys and a 2-minute speed test.
+
+- **Packed to the Gills:** a new name and a new look, with its own fish, workers, robots and factory. It's now the full game, from one pair of hands to clearing the whole million. New: tools that level up, sea mines hidden in the pile, tornadoes, basketball hoops, a museum, New Game+ and text chat (T).
+- **Pot Luck:** a full trip loop with fishing grounds, pots that keep soaking, a port with upgrades, and a career with seasons. Text chat (T).
+- **Sinking Ship:** motion-sickness settings, clearer screens and text chat (T).
+- **Flail Street:** two players can share one keyboard, there's a controls card in the first round, and you can restart from pause.
+- **Magic School Manager:** controller support, bigger or smaller menus, and starting a new school after yours closes.
+- **Driftport:** controller support, bigger or smaller menus, and starting again after a loss.
+- **Lanternfall:** controller support and quick restart.
+- **Seedworlds:** buy 10 or as many as you can afford, and a guide for your first world.
+
+**Playing together?** Everyone needs the same build.
+
+## Help us test: the 2-minute speed test
+Double-click **`Speed test.bat`** next to the game. It plays itself for 2 minutes and saves a small text file beside the game. Please send us that file. It lists your processor, graphics card, memory and frame rates. It doesn't include your name or any of your files, and it doesn't touch your saves.
 
 ## "Windows protected your PC"
 The games aren't code-signed yet, so Windows warns the first time. Click **More info**, then **Run anyway**.
