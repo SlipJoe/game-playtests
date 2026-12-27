@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-27, second build** (version `2026.12.27` for every game). The links always give the **newest build**.
+**Current build: 2026-12-27, third build** (version `2026.12.27` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -16,13 +16,14 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-27
-**New in the second build of the day, Packed to the Gills:**
+**New in today's second and third builds, Packed to the Gills:**
 - The pile is now **two million fish**, in a bigger hall, with bigger fish slides.
 - **Ladders and catwalks** lead up to a bridge above the pile.
 - The packer and hopper are much faster and bigger, and the last packer upgrade makes overfilling nearly impossible.
 - **Friends** each bring a truckload of extra fish, speed up the packer, and take one of the 12 jobs.
 - **New Game+ keeps what you earned** instead of handing you everything, and you can start a new pile after every clear.
-- A **timer** under the fish count, your **fastest clear** on the gym scoreboard, and an achievement for buying everything.
+- A **timer** under the fish count, your **fastest clear** on the gym scoreboard, and achievements for buying everything and for a fast clear.
+- A first clear now takes **about 3 hours** for any group size.
 - Fixed: the last few fish could get stuck and block the ending.
 - Old saves carry over with the same percentage cleared.
 
