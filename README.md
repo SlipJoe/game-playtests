@@ -2,11 +2,11 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-27** (version `2026.12.27` for every game). The links always give the **newest build**.
+**Current build: 2026-12-27, second build** (version `2026.12.27` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
-| **Packed to the Gills** *(was Slime Line)* | First-person fish-packing: clear a mountain of a million fish with ever sillier tools, staff and robots. Fish stick to your face. | 1–4, online co-op | [PackedToTheGills.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/PackedToTheGills.zip) |
+| **Packed to the Gills** *(was Slime Line)* | First-person fish-packing: clear a mountain of two million fish with ever sillier tools, staff and robots. Fish stick to your face. | 1–4, online co-op | [PackedToTheGills.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/PackedToTheGills.zip) |
 | **Pot Luck** | Crab-fishing comedy on a rolling deck: ropes, pots, storms and going overboard. | 1–4, online co-op | [PotLuck.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/PotLuck.zip) |
 | **Sinking Ship** | Keep a goofy cartoon ocean liner afloat: leaks, fires, krakens, icebergs. | 1–6, online co-op | [SinkingShip.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/SinkingShip.zip) |
 | **Flail Street** | Inflatable tube guys run rival shops. Flail your arms to do the moves customers ask for. | 1–2 on one PC | [FlailStreet.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/FlailStreet.zip) |
@@ -16,9 +16,19 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-27
+**New in the second build of the day, Packed to the Gills:**
+- The pile is now **two million fish**, in a bigger hall, with bigger fish slides.
+- **Ladders and catwalks** lead up to a bridge above the pile.
+- The packer and hopper are much faster and bigger, and the last packer upgrade makes overfilling nearly impossible.
+- **Friends** each bring a truckload of extra fish, speed up the packer, and take one of the 12 jobs.
+- **New Game+ keeps what you earned** instead of handing you everything, and you can start a new pile after every clear.
+- A **timer** under the fish count, your **fastest clear** on the gym scoreboard, and an achievement for buying everything.
+- Fixed: the last few fish could get stuck and block the ending.
+- Old saves carry over with the same percentage cleared.
+
 **Every game:** Low, Medium and High graphics, a sharpness setting, a frame rate cap, changeable keys and a 2-minute speed test.
 
-- **Packed to the Gills:** a new name and a new look, with its own fish, workers, robots and factory. It's now the full game, from one pair of hands to clearing the whole million. New: tools that level up, sea mines hidden in the pile, tornadoes, basketball hoops, a museum, New Game+ and text chat (T).
+- **Packed to the Gills:** a new name and a new look, with its own fish, workers, robots and factory. It's now the full game, from one pair of hands to clearing the whole pile. New: tools that level up, sea mines hidden in the pile, tornadoes, basketball hoops, a museum, New Game+ and text chat (T).
 - **Pot Luck:** a full trip loop with fishing grounds, pots that keep soaking, a port with upgrades, and a career with seasons. Text chat (T).
 - **Sinking Ship:** motion-sickness settings, clearer screens and text chat (T).
 - **Flail Street:** two players can share one keyboard, there's a controls card in the first round, and you can restart from pause.
