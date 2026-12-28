@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-28, third build** (version `2026.12.28` for every game). The links always give the **newest build**.
+**Current build: 2026-12-28, fourth build** (version `2026.12.28` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -17,6 +17,10 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 
 ## What's new in 2026-12-28
 **Newest build:**
+- **2 Million Fish, Pot Luck and Sinking Ship:** the comic-book look is now the normal look. Prefer it plain, or need more speed? Switch it off in Settings, Display & controls.
+- **Pot Luck and Sinking Ship:** the sea is now made from real recordings, and below deck it booms like a sea cave. Almost every other sound is new too: footsteps, ropes, metal, doors, ice, crabs, coins and menus. You can hear your crewmates walking. Tell us which sounds you don't like.
+
+**Earlier today, third build:**
 - **Pot Luck and Sinking Ship:** the ocean has a voice. Waves break around you, the hull groans, and when a rogue wave is coming everything goes quiet except the roar. Headphones on.
 - **Sinking Ship:** your first voyage has a short lesson. Follow the golden arrow and finish it for an achievement. New sounds for the engine, cannon, fires, leaks, icebergs and sinking. Waves no longer throw you off the ship, and icebergs no longer poke through the hull.
 - **Pot Luck:** it no longer rains or snows inside the cabin.
