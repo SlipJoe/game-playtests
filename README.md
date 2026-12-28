@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-27, fifth build** (version `2026.12.27` for every game). The links always give the **newest build**.
+**Current build: 2026-12-27, sixth build** (version `2026.12.27` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -17,6 +17,9 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 
 ## What's new in 2026-12-27
 **New in today's later builds, 2 Million Fish:**
+- **New art:** a proper logo, real fish splatting on your face, better slime, and new rubber gloves.
+- **If the game crashes,** the next start offers to save a small report file. Please send it to us. It has your PC's parts and what was going on, not your name or files, and nothing is sent by itself.
+- **Co-op on a poor connection** no longer leaves a friend looking at an out-of-date pile, and a plug icon shows when the connection stalls.
 - **New name: 2 Million Fish** (was Packed to the Gills). Your save carries over.
 - The pile is now **two million fish**, in a bigger hall, with bigger fish slides.
 - **Ladders and catwalks** lead up to a bridge above the pile.
