@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-27, twelfth build** (version `2026.12.27` for every game). The links always give the **newest build**.
+**Current build: 2026-12-28** (version `2026.12.28` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -15,8 +15,14 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Lanternfall** | Fall through a dark cave with a lantern that's running out. Made for phones, works with a mouse. | 1 | [Lanternfall.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Lanternfall.zip) |
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
-## What's new in 2026-12-27
+## What's new in 2026-12-28
 **Newest build:**
+- **Voice chat** in 2 Million Fish (hold **X**), Pot Luck and Sinking Ship (hold **V**). Settings can turn it off or leave the microphone open, and has a volume for each player. Walls muffle people, and under water everyone gurgles. It's brand new and hasn't had many real people on it yet, so please tell us how it sounds.
+- **2 Million Fish:** you now work for **Bottom Line Seafood**. The plunger gun zips you to walls and ceilings, pulls friends over, and brings back one big clump of fish. Slap people with a fish. The cannon knocks them flat. Floor robots swallow fish and dock at a hopper. Get every achievement for a full fish costume.
+- **Pot Luck:** a microphone on the bridge that blasts out on deck, radios, crew quarters with bunks and a mirror, 18 achievements with things to wear, and six very strange catches. First-aid kits are limited. She can't sink any more: big hits flood the cabin, blow the fuses or jam the crane instead. New menus.
+- **Pot Luck and Sinking Ship:** sometimes there's something in the water. It's harmless. Settings can turn it off.
+
+## What came before (2026-12-27)
 - **2 Million Fish:** chunky new menus with a picture for every item and achievement, controller buttons shown as pictures, chunky new lettering, furnished rooms, real sounds in place of the last beeps, and ten tunes instead of one. **Playing with friends?** Look out for six silly toys in the shop near the end, trampolines included. **Just added:** a short tutorial, shown once per player, in your own plant or a friend's, with an achievement for finishing it.
 - **Pot Luck:** the crew look like people, the cabin below deck is furnished, and bright colours no longer burn out. **Just added:** a whole new boat, crane and deck, proper crabs and pots, a painted sky, and rogue waves that look like waves.
 - **Sinking Ship:** a whole new ship, from the striped awning over the wheel to the boiler in the hold. The crew are proper sailors and the passengers wear their Sunday best. A kraken that watches you, icebergs with penguins, a ghost galleon, curling rogue waves, and a different-coloured harbour town at every port. **Just added:** weather for every route, with rain and lightning, snow under northern lights, mist, moonlit nights and sunsets. Bright colours no longer burn out.
