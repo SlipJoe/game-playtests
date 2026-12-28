@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-27, sixth build** (version `2026.12.27` for every game). The links always give the **newest build**.
+**Current build: 2026-12-27, seventh build** (version `2026.12.27` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -16,7 +16,18 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-27
-**New in today's later builds, 2 Million Fish:**
+**Newest build:**
+- **2 Million Fish:** chunky new menus with a picture for every item and achievement, controller buttons shown as pictures, furnished rooms, real sounds in place of the last beeps, and five tunes instead of one. **Playing with friends?** Look out for six silly toys in the shop near the end, trampolines included.
+- **Pot Luck:** the crew look like people, the cabin below deck is furnished, and bright colours no longer burn out.
+- **Sinking Ship:** bright colours no longer burn out.
+- **Pot Luck and Sinking Ship:** they offer to save a crash report, a plug sign shows when the connection stalls, and the wheel lets go if a friend drops out.
+- **Driftport:** furniture looks like furniture, and crew wear what they do.
+- **Flail Street:** a livelier street and menu.
+- **Seedworlds:** a picture for every building.
+- **Lanternfall:** solid-looking rock and thorns.
+- **Magic School Manager:** pop-ups no longer cover the side panel.
+
+**Earlier today, 2 Million Fish:**
 - **New art:** a proper logo, real fish splatting on your face, better slime, and new rubber gloves.
 - **If the game crashes,** the next start offers to save a small report file. Please send it to us. It has your PC's parts and what was going on, not your name or files, and nothing is sent by itself.
 - **Co-op on a poor connection** no longer leaves a friend looking at an out-of-date pile, and a plug icon shows when the connection stalls.
