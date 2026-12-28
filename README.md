@@ -17,6 +17,12 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 
 ## What's new in 2026-12-28
 **Newest build:**
+- **2 Million Fish** runs much faster on weaker PCs: about half as fast again on High where the graphics card is the limit. It should look the same, so tell us if anything doesn't.
+- **2 Million Fish:** fixed a bright patch of sunlight that came through the far wall and vanished as you walked closer.
+- **Seedworlds** runs about four times faster on weaker PCs.
+- **Pot Luck and Lanternfall:** a little less work for the processor.
+
+**Earlier today, seventh build:**
 - **Sinking Ship:** real brass dials on the bridge for steam, water, hull and passengers, and a board that shows how far you've come. Nothing at the wheel is drawn on your screen any more.
 - **Sinking Ship:** voice pipes. Stand at the brass mouth in the hold or by the stern cannon and the bridge hears you. It also runs a good deal faster on weaker PCs.
 - **Pot Luck:** the weather is different every trip. The storm can come early or late, short or long, with or without a blizzard, and sometimes with a lull you shouldn't trust. It rolls in slowly enough to watch, and some trips get a sunset.
