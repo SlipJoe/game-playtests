@@ -17,6 +17,13 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 
 ## What's new in 2026-12-28
 **Newest build:**
+- **Sinking Ship:** real brass dials on the bridge for steam, water, hull and passengers, and a board that shows how far you've come. Nothing at the wheel is drawn on your screen any more.
+- **Sinking Ship:** voice pipes. Stand at the brass mouth in the hold or by the stern cannon and the bridge hears you. It also runs a good deal faster on weaker PCs.
+- **Pot Luck:** the weather is different every trip. The storm can come early or late, short or long, with or without a blizzard, and sometimes with a lull you shouldn't trust. It rolls in slowly enough to watch, and some trips get a sunset.
+- **Both:** new water. Dark, cold and deep in Pot Luck, bright with a net of foam in Sinking Ship. The wind now follows the weather, from a sigh on a calm day to a howl in a storm, and no two thunderstorms are alike.
+- **2 Million Fish:** a barer screen. No more list of who bought what: look and listen.
+
+**Earlier today, sixth build:**
 - **Pot Luck and Sinking Ship:** the person steering is now the lookout. Nothing on screen warns anyone: trouble shows on the bridge's instruments or out of the window. Their voice goes out over the whole boat. Talk to your crew!
 - **Pot Luck:** a redesigned boat. The bridge now looks out over the deck and the bow, you can walk all the way round the house, and there's a rope ladder on each side to climb back aboard. A microphone post on deck lets you talk back to the bridge.
 - **Pot Luck:** a bridge with windows all round, floodlights, a searchlight that follows your eyes, and two alarms, all worked from the wheel.
