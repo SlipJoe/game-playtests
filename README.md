@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-27, eleventh build** (version `2026.12.27` for every game). The links always give the **newest build**.
+**Current build: 2026-12-27, twelfth build** (version `2026.12.27` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -17,9 +17,9 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 
 ## What's new in 2026-12-27
 **Newest build:**
-- **2 Million Fish:** chunky new menus with a picture for every item and achievement, controller buttons shown as pictures, chunky new lettering, furnished rooms, real sounds in place of the last beeps, and ten tunes instead of one. **Playing with friends?** Look out for six silly toys in the shop near the end, trampolines included.
-- **Pot Luck:** the crew look like people, the cabin below deck is furnished, and bright colours no longer burn out.
-- **Sinking Ship:** a whole new ship, from the striped awning over the wheel to the boiler in the hold. The crew are proper sailors and the passengers wear their Sunday best. **Just added:** a kraken that watches you, icebergs with penguins, a ghost galleon, curling rogue waves, and a different-coloured harbour town at every port. Bright colours no longer burn out.
+- **2 Million Fish:** chunky new menus with a picture for every item and achievement, controller buttons shown as pictures, chunky new lettering, furnished rooms, real sounds in place of the last beeps, and ten tunes instead of one. **Playing with friends?** Look out for six silly toys in the shop near the end, trampolines included. **Just added:** a short tutorial, shown once per player, in your own plant or a friend's, with an achievement for finishing it.
+- **Pot Luck:** the crew look like people, the cabin below deck is furnished, and bright colours no longer burn out. **Just added:** a whole new boat, crane and deck, proper crabs and pots, a painted sky, and rogue waves that look like waves.
+- **Sinking Ship:** a whole new ship, from the striped awning over the wheel to the boiler in the hold. The crew are proper sailors and the passengers wear their Sunday best. A kraken that watches you, icebergs with penguins, a ghost galleon, curling rogue waves, and a different-coloured harbour town at every port. **Just added:** weather for every route, with rain and lightning, snow under northern lights, mist, moonlit nights and sunsets. Bright colours no longer burn out.
 - **Every game** now offers to save a crash report if it closed by itself. Please send it to us.
 - **Pot Luck and Sinking Ship:** a plug sign shows when the connection stalls, and the wheel lets go if a friend drops out.
 - **Driftport:** furniture looks like furniture, and crew wear what they do.
