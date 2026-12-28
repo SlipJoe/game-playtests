@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-28, fourth build** (version `2026.12.28` for every game). The links always give the **newest build**.
+**Current build: 2026-12-28, fifth build** (version `2026.12.28` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -17,6 +17,16 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 
 ## What's new in 2026-12-28
 **Newest build:**
+- **Pot Luck and Sinking Ship:** the person steering is now the lookout. Only they are warned about rogue waves, they have to spot the rest out of the window, and their voice goes out over the whole boat. Talk to your crew!
+- **Pot Luck:** a redesigned boat. The bridge now looks out over the deck and the bow, you can walk all the way round the house, and there's a rope ladder on each side to climb back aboard. A microphone post on deck lets you talk back to the bridge.
+- **Pot Luck:** a bridge with windows all round, floodlights, a searchlight that follows your eyes, and two alarms, all worked from the wheel.
+- **Sinking Ship:** a whole new ship, modelled on the great old liners, with a proper bridge. Passengers no longer walk over the stairs.
+- **Both:** a nearly bare screen. No list of events, no gauges you don't need. If someone goes overboard there's a big splash, so scream.
+- **Both:** a big foghorn at the wheel. In Pot Luck, the skipper's chair spins.
+- **Both:** a huge new rogue wave that rears up and breaks, whirlpools, waterspouts, and pitch-dark storms with lightning. Watch the horizon.
+- **Both:** name your boat and see it painted on the bow. The paint shop in port has colours, flags and figureheads, with 32 new achievements to unlock them.
+
+**Earlier today, fourth build:**
 - **2 Million Fish, Pot Luck and Sinking Ship:** the comic-book look is now the normal look. Prefer it plain, or need more speed? Switch it off in Settings, Display & controls.
 - **Pot Luck and Sinking Ship:** the sea is now made from real recordings, and below deck it booms like a sea cave. Almost every other sound is new too: footsteps, ropes, metal, doors, ice, crabs, coins and menus. You can hear your crewmates walking. Tell us which sounds you don't like.
 
