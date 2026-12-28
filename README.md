@@ -17,14 +17,14 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 
 ## What's new in 2026-12-28
 **Newest build:**
-- **Pot Luck and Sinking Ship:** the person steering is now the lookout. Only they are warned about rogue waves, they have to spot the rest out of the window, and their voice goes out over the whole boat. Talk to your crew!
+- **Pot Luck and Sinking Ship:** the person steering is now the lookout. Nothing on screen warns anyone: trouble shows on the bridge's instruments or out of the window. Their voice goes out over the whole boat. Talk to your crew!
 - **Pot Luck:** a redesigned boat. The bridge now looks out over the deck and the bow, you can walk all the way round the house, and there's a rope ladder on each side to climb back aboard. A microphone post on deck lets you talk back to the bridge.
 - **Pot Luck:** a bridge with windows all round, floodlights, a searchlight that follows your eyes, and two alarms, all worked from the wheel.
 - **Sinking Ship:** a whole new ship, modelled on the great old liners, with a proper bridge. Passengers no longer walk over the stairs.
 - **Both:** a nearly bare screen. No list of events, no gauges you don't need. If someone goes overboard there's a big splash, so scream.
-- **Both:** a big foghorn at the wheel. In Pot Luck, the skipper's chair spins.
+- **Both:** a big foghorn at the wheel, from a real ship. In Pot Luck, sit in the skipper's chair and hold A or D.
 - **Both:** a huge new rogue wave that rears up and breaks, whirlpools, waterspouts, and pitch-dark storms with lightning. Watch the horizon.
-- **Both:** name your boat and see it painted on the bow. The paint shop in port has colours, flags and figureheads, with 32 new achievements to unlock them.
+- **Both:** name your boat and see it painted on the bow. The paint shop in port has colours, flags, figureheads and steering wheels (pizza included), with 40 new achievements to unlock them.
 
 **Earlier today, fourth build:**
 - **2 Million Fish, Pot Luck and Sinking Ship:** the comic-book look is now the normal look. Prefer it plain, or need more speed? Switch it off in Settings, Display & controls.
