@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-28, second build** (version `2026.12.28` for every game). The links always give the **newest build**.
+**Current build: 2026-12-28, third build** (version `2026.12.28` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -17,13 +17,19 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 
 ## What's new in 2026-12-28
 **Newest build:**
+- **Pot Luck and Sinking Ship:** the ocean has a voice. Waves break around you, the hull groans, and when a rogue wave is coming everything goes quiet except the roar. Headphones on.
+- **Sinking Ship:** your first voyage has a short lesson. Follow the golden arrow and finish it for an achievement. New sounds for the engine, cannon, fires, leaks, icebergs and sinking. Waves no longer throw you off the ship, and icebergs no longer poke through the hull.
+- **Pot Luck:** it no longer rains or snows inside the cabin.
+- **All three co-op games:** a **comic-book look** you can switch on in Settings, Display & controls. Tell us if you like it.
+
+**Earlier today, second build:**
 - **Pot Luck:** your first trip now has a short lesson. Follow the golden arrow, and finish it for an achievement. You can shove pots along the deck (**E**, empty hands), so none get stuck out of the crane's reach.
 - **Sinking Ship:** new menus with pictures, a locker (title screen, or the mirror on deck) and 19 achievements with things to wear.
 - **Pot Luck and Sinking Ship:** real rain, wind and thunder.
 - **2 Million Fish:** your bare hand rests closer instead of being stretched out in front of you.
 - **Voice chat** now starts with the microphone open. Settings has a push-to-talk switch (2 Million Fish **X**, Pot Luck and Sinking Ship **V**).
 
-**Earlier today:**
+**Earlier today, first build:**
 - **Voice chat** in all three co-op games, with a volume for each player. Walls muffle people, and under water everyone gurgles. It hasn't had many real people on it yet, so please tell us how it sounds.
 - **2 Million Fish:** you now work for **Bottom Line Seafood**. The plunger gun zips you to walls and ceilings, pulls friends over, and brings back one big clump of fish. Slap people with a fish. The cannon knocks them flat. Floor robots swallow fish and dock at a hopper. Get every achievement for a full fish costume.
 - **Pot Luck:** a microphone on the bridge that blasts out on deck, radios, crew quarters with bunks and a mirror, 18 achievements with things to wear, and six very strange catches. First-aid kits are limited. She can't sink any more: big hits flood the cabin, blow the fuses or jam the crane instead. New menus.
