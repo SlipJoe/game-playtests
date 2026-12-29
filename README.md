@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-28, eleventh build** (version `2026.12.28` for every game). The links always give the **newest build**.
+**Current build: 2026-12-28, twelfth build** (version `2026.12.28` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -17,6 +17,9 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 
 ## What's new in 2026-12-28
 **Newest build:**
+- **Sinking Ship, Pot Luck and 2 Million Fish:** emotes. Tap **Z** to wave. Hold **Z** and press **W, A, S, D** or **Space** to cheer, point, facepalm, dance or salute. Passengers and plant staff wave back.
+
+**Earlier today, eleventh build:**
 - **Sinking Ship, Pot Luck and 2 Million Fish:** faces! People blink, look around, worry, strain, gape and grin. In voice chat, mouths move when your friends talk.
 - **2 Million Fish:** napping staff close their eyes.
 
