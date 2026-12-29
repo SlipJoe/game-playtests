@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-28, ninth build** (version `2026.12.28` for every game). The links always give the **newest build**.
+**Current build: 2026-12-28, tenth build** (version `2026.12.28` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -17,6 +17,11 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 
 ## What's new in 2026-12-28
 **Newest build:**
+- **Sinking Ship, Pot Luck and 2 Million Fish:** people walk on their own legs now, with arms that swing, carry, dig and flail. No more waddling.
+- **Sinking Ship:** passengers have manners. They stop to take the air, tip their hats, wave hankies, check their watches and hold their hats in the wind. They do not take tentacles well.
+- **Pot Luck:** a few more strange things at sea, and no more often than before.
+
+**Earlier today, ninth build:**
 - **Sinking Ship:** the sun moves. Sail through a sunset into the moonlight, or start in the dark and meet the sunrise. Every voyage starts at a different hour.
 - **Sinking Ship:** the weather changes on the way. Showers, squalls and fog banks blow in and out again, storms have lulls, and the ice field has blizzards and clear, starry gaps.
 - **Pot Luck and Sinking Ship:** strange things at sea are much rarer now. Don't expect to see one. Don't expect not to.
