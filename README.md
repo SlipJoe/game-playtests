@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-28, thirteenth build** (version `2026.12.28` for every game). The links always give the **newest build**.
+**Current build: 2026-12-28, fourteenth build** (version `2026.12.28` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -17,6 +17,10 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 
 ## What's new in 2026-12-28
 **Newest build:**
+- **Sinking Ship, Pot Luck and 2 Million Fish:** high fives. Stand face to face with a friend and wave at each other.
+- **Emotes on a controller:** hold the right bumper, tilt the left stick at a picture and let go. In 2 Million Fish, press Back instead (once for the pictures, twice to wave). Help is in the pause menu.
+
+**Earlier today, thirteenth build:**
 - **Sinking Ship, Pot Luck and 2 Million Fish:** hold **Z** and a small ring of pictures shows the emotes and their keys. A quick tap still just waves.
 - **Co-op in all three:** fixed a stutter where a friend's game could freeze for a moment, up to a couple of seconds, while the host's carried on.
 
