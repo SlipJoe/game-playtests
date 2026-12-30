@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-30, fourth build** (version `2026.12.30` for every game). The links always give the **newest build**.
+**Current build: 2026-12-30, fifth build** (version `2026.12.30` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -16,6 +16,12 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-30
+**Fifth build of the day:**
+- **Pot Luck:** the anchor sounds like a ton of iron now: roaring chain, clunking crank, a much bigger splash. Drop it at full speed for a new achievement and something to wear.
+- **2 Million Fish, Pot Luck and Sinking Ship:** hats with floppy bits flop. Nightcaps, octopus arms, scarves, ties and ponytails swing when you run, spin or get thrown.
+- **Two new hairstyles in all three:** Balding and Comb-over. The comb-over does not survive a fall.
+- **Pot Luck and Sinking Ship:** smoother hats in the locker.
+
 **Fourth build of the day. Pot Luck has an anchor:**
 - A red lever on the foredeck drops it, a hand crank brings it back. Don't let go half way, and don't stand on the striped paint.
 - Drop it at full speed and the boat stops dead. Nothing aboard does: crew, crab pots, barrels and crabs all keep going.
