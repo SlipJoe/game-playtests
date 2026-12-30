@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-30, fifth build** (version `2026.12.30` for every game). The links always give the **newest build**.
+**Current build: 2026-12-30, sixth build** (version `2026.12.30` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -16,6 +16,13 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-30
+**Sixth build of the day:**
+- **2 Million Fish, Pot Luck and Sinking Ship:** long hair and bobs swing in separate locks. Three new hairstyles: Big beard, Mullet and Receding.
+- **Pot Luck:** the anchor chain rattles instead of chiming, and the bunks look like somebody sleeps in them.
+- **2 Million Fish:** the extra packing lines are proper little machines now.
+- **Sinking Ship:** real cargo crates in the hold.
+- **A redrawn thing in every other game:** Magic School's fireplace and stove, Driftport's bar, Flail Street's blowers, Lanternfall's shrines, Seedworlds' mining drill.
+
 **Fifth build of the day:**
 - **Pot Luck:** the anchor sounds like a ton of iron now: roaring chain, clunking crank, a much bigger splash. Drop it at full speed for a new achievement and something to wear.
 - **2 Million Fish, Pot Luck and Sinking Ship:** hats with floppy bits flop. Nightcaps, octopus arms, scarves, ties and ponytails swing when you run, spin or get thrown.
