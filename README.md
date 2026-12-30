@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-30, eighth build** (version `2026.12.30` for every game). The links always give the **newest build**.
+**Current build: 2026-12-30, ninth build** (version `2026.12.30` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -16,6 +16,12 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-30
+**Ninth build of the day. New customers, smoother lines, a speed check:**
+- **Flail Street:** twelve kinds of customer, from grannies to dog walkers. They watch the winning tube guy, clap, tap their feet, check their watches and storm off steaming. Smooth outlines everywhere, and it runs faster.
+- **Magic School Manager:** proper writing desks, with different things on them in each kind of classroom.
+- **Pot Luck, Sinking Ship and 2 Million Fish:** the comic-book look costs less, so slower PCs get a few more frames. Pot Luck's ropes no longer hold the game up on a weak graphics chip.
+- **Pot Luck:** the first-trip arrow no longer flips to and fro when a pot sits at the edge of the crane's reach.
+
 **Eighth build of the day. Better-looking furniture and shops:**
 - **Flail Street:** all ten shopfronts are new, each with a giant model of what it sells on the roof.
 - **Magic School Manager:** new beds and tables. Students now sleep in their beds instead of standing on them.
