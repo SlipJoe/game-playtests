@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-30, sixth build** (version `2026.12.30` for every game). The links always give the **newest build**.
+**Current build: 2026-12-30, seventh build** (version `2026.12.30` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -16,6 +16,15 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-30
+**Seventh build of the day. Easier to read, easier on the eyes and ears:**
+- **Pot Luck and Sinking Ship:** turn down the wind, rain and sea by themselves in Settings. Warnings like thunder and a great wave stay loud.
+- **Pot Luck:** a heavier anchor chain. The eel and the broken fuse box glow without strobing.
+- **2 Million Fish:** no light blinks faster than three times a second any more.
+- **Sinking Ship:** crew names in the corner are readable against a bright sky.
+- **Lanternfall:** bigger text in the Workshop and during a fall.
+- **Driftport and Magic School Manager:** repeated sounds vary a little.
+- **Seedworlds and Driftport:** slightly brighter text where it was dim.
+
 **Sixth build of the day:**
 - **2 Million Fish, Pot Luck and Sinking Ship:** long hair and bobs swing in separate locks. Three new hairstyles: Big beard, Mullet and Receding.
 - **Pot Luck:** the anchor chain rattles instead of chiming, and the bunks look like somebody sleeps in them.
