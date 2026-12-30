@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-30, third build** (version `2026.12.30` for every game). The links always give the **newest build**.
+**Current build: 2026-12-30, fourth build** (version `2026.12.30` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -16,6 +16,20 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-30
+**Fourth build of the day. Pot Luck has an anchor:**
+- A red lever on the foredeck drops it, a hand crank brings it back. Don't let go half way, and don't stand on the striped paint.
+- Drop it at full speed and the boat stops dead. Nothing aboard does: crew, crab pots, barrels and crabs all keep going.
+- A small screen by the wheel shows if it's up or down. The shipyard sells a motor for it, worked from the bridge.
+
+**Every game had an art check:**
+- **Pot Luck and Sinking Ship:** pick the lettering when you name your ship, and there are 12 new names.
+- **Sinking Ship:** a cream and red steel hull (repaint it as you like), and leaks that gush.
+- **2 Million Fish:** paler walls, a clearer Packer, and the Pile is properly grey again.
+- **Lanternfall:** you can see the cave now. New rock, spikes, shrines and lantern.
+- **Driftport and Magic School Manager:** clearer floors, walls and people. Room signs and names no longer cover things.
+- **Flail Street:** the tube guys stand out from the street, and scores are easier to read.
+- **Seedworlds:** you can read prices you can't afford yet, and Legacy upgrades have pictures.
+
 **Third build of the day, a tidy-up:**
 - **Sinking Ship:** the hull is properly closed. No more odd marks, or inside walls showing through the outside.
 - **2 Million Fish, Pot Luck and Sinking Ship:** about 30 small parts that floated in mid-air are attached now, from crab eyes to roof horns.
