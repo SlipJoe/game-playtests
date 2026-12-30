@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-28, fourteenth build** (version `2026.12.28` for every game). The links always give the **newest build**.
+**Current build: 2026-12-29** (version `2026.12.29` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -15,10 +15,24 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Lanternfall** | Fall through a dark cave with a lantern that's running out. Made for phones, works with a mouse. | 1 | [Lanternfall.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Lanternfall.zip) |
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
-## What's new in 2026-12-28
-**Newest build:**
+## What's new in 2026-12-29
+**2 Million Fish, a big update after a long playtest:**
+- **The claw is an arcade machine.** It follows where you look. Let it stop swinging, drop it, and a clean grab brings extra fish. Claw operators on your crew work real claws too.
+- **28 kinds of fish, 28 different fish,** and a giant museum aquarium to keep them all in.
+- **A new pile pours in through the roof** and grows in front of you. Don't stand under it. Or do.
+- **Proper models** for the snake, tornado, ice, basketball hoop, trampolines, goo ball and more.
+- **Tools retuned by playing with each one.** The tornado is much stronger, the plunger is quick again, the cannon shoots one ball of fish dead straight, and the kazoo needs you to breathe.
+- **Treasures** lie on the pile as the real thing, and only players can pick them up.
+- **The wardrobe shows you** from head to boots. The menu shows your own pile, as you left it. You're told when a tool's mastery is ready.
+- **Fixed:** getting stuck just before the end, ice that couldn't be broken, falling into the pile, staff standing inside each other, fish showing in empty tools, H doing two things, and menus running off the screen.
+- **Much less text,** two tunes fewer, and shorter gaps between songs.
+
+**Every game:** the How to play pages are gone. The games show you as you go. In Pot Luck and Sinking Ship, "Show me with arrows" is in the pause menu.
+
+## What came in 2026-12-28
+**Last build of the day:**
 - **Sinking Ship, Pot Luck and 2 Million Fish:** high fives. Stand face to face with a friend and wave at each other.
-- **Emotes on a controller:** hold the right bumper, tilt the left stick at a picture and let go. In 2 Million Fish, press Back instead (once for the pictures, twice to wave). Help is in the pause menu.
+- **Emotes on a controller:** hold the right bumper, tilt the left stick at a picture and let go. In 2 Million Fish, press Back instead (once for the pictures, twice to wave).
 
 **Earlier today, thirteenth build:**
 - **Sinking Ship, Pot Luck and 2 Million Fish:** hold **Z** and a small ring of pictures shows the emotes and their keys. A quick tap still just waves.
