@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-30** (version `2026.12.30` for every game). The links always give the **newest build**.
+**Current build: 2026-12-30, second build** (version `2026.12.30` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -16,6 +16,13 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-30
+**Second build of the day:**
+- **2 Million Fish, Pot Luck and Sinking Ship:** a softer comic-book look. Shadows are cool blue instead of nearly black, and the pen strokes leave more plain space, so people stand out.
+- **Pot Luck:** calm grey deck walls instead of bright red. The hull is still any colour you paint it. No more odd dark marks on its side.
+- **Sinking Ship:** the passengers' hats are properly round.
+- **Driftport and Magic School Manager:** a picture beside everything on the build menus.
+
+**First build:**
 - **2 Million Fish, Pot Luck and Sinking Ship: new people.** Big eyes, noodle arms and proper work clothes. Choose your skin, eyes, hair and hair colour (in the Wardrobe or the Locker, under **You**). Hair tucks under your hat.
 - **They talk.** In voice chat, mouths move and a hand joins in.
 - **2 Million Fish:** every employee you hire looks different.
