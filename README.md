@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-29** (version `2026.12.29` for every game). The links always give the **newest build**.
+**Current build: 2026-12-30** (version `2026.12.30` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -15,7 +15,16 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Lanternfall** | Fall through a dark cave with a lantern that's running out. Made for phones, works with a mouse. | 1 | [Lanternfall.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Lanternfall.zip) |
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
-## What's new in 2026-12-29
+## What's new in 2026-12-30
+- **2 Million Fish, Pot Luck and Sinking Ship: new people.** Big eyes, noodle arms and proper work clothes. Choose your skin, eyes, hair and hair colour (in the Wardrobe or the Locker, under **You**). Hair tucks under your hat.
+- **They talk.** In voice chat, mouths move and a hand joins in.
+- **2 Million Fish:** every employee you hire looks different.
+- **Sinking Ship:** every passenger looks different too.
+- **Flail Street:** lashes, a ponytail and pigtails in the wardrobe, all free.
+- **Pot Luck:** clicking the pause menu in port can't buy things behind it any more.
+- Your saves and unlocked clothes carry over. **Tell us what you think of the new people!**
+
+## What came in 2026-12-29
 **Third build of the day: every game checked from top to bottom:**
 - **Driftport:** the Build, Rooms and Furniture menus open properly. Before, you couldn't pick anything from them. Guards stop fights instead of joining in, people heal, miserable crew walk out, and boarders cut through walls.
 - **Magic School Manager:** duels in the Dueling Hall really happen now. Scholars pay no tuition, sweethearts are remembered, and the bell no longer snatches your lunch.
