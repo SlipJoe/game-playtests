@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-30, seventh build** (version `2026.12.30` for every game). The links always give the **newest build**.
+**Current build: 2026-12-30, eighth build** (version `2026.12.30` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -16,6 +16,11 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-30
+**Eighth build of the day. Better-looking furniture and shops:**
+- **Flail Street:** all ten shopfronts are new, each with a giant model of what it sells on the roof.
+- **Magic School Manager:** new beds and tables. Students now sleep in their beds instead of standing on them.
+- **Pot Luck:** the cabin has a proper card table, made from a cable spool, and two odd buckets to sit on.
+
 **Seventh build of the day. Easier to read, easier on the eyes and ears:**
 - **Pot Luck and Sinking Ship:** turn down the wind, rain and sea by themselves in Settings. Warnings like thunder and a great wave stay loud.
 - **Pot Luck:** a heavier anchor chain. The eel and the broken fuse box glow without strobing.
