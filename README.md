@@ -27,6 +27,12 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 - **Fixed:** getting stuck just before the end, ice that couldn't be broken, falling into the pile, staff standing inside each other, fish showing in empty tools, H doing two things, and menus running off the screen.
 - **Much less text,** two tunes fewer, and shorter gaps between songs.
 
+**Second build of the day: Pot Luck and Sinking Ship, checked top to bottom:**
+- **Pot Luck, new to look at:** a proper freezer, galley and first-aid locker, frozen fish blocks, chopped bait, and real crewmates when you carry one. Ghosts look like the person who died.
+- **Pot Luck, fixed:** pots lost while hauling, a second buoy jamming the hauler, someone pulling the wheel out of your hands, first-aid kits vanishing at the end of a trip, and strange catches that didn't count. Coffee takes 20 seconds to brew. Hold E to run for port, so nobody does it by accident.
+- **Sinking Ship:** you can see cannonballs fly, both ways, and where they land. Pictures over the tool racks instead of words.
+- **Sinking Ship, fixed:** fires inside a funnel where no bucket could reach, waves stealing tools from people below deck, and the cannon telling you to swing the wrong way.
+
 **Every game:** the How to play pages are gone. The games show you as you go. In Pot Luck and Sinking Ship, "Show me with arrows" is in the pause menu.
 
 ## What came in 2026-12-28
