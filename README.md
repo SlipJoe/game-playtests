@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-30, second build** (version `2026.12.30` for every game). The links always give the **newest build**.
+**Current build: 2026-12-30, third build** (version `2026.12.30` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -16,6 +16,10 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-30
+**Third build of the day, a tidy-up:**
+- **Sinking Ship:** the hull is properly closed. No more odd marks, or inside walls showing through the outside.
+- **2 Million Fish, Pot Luck and Sinking Ship:** about 30 small parts that floated in mid-air are attached now, from crab eyes to roof horns.
+
 **Second build of the day:**
 - **2 Million Fish, Pot Luck and Sinking Ship:** a softer comic-book look. Shadows are cool blue instead of nearly black, and the pen strokes leave more plain space, so people stand out.
 - **Pot Luck:** calm grey deck walls instead of bright red. The hull is still any colour you paint it. No more odd dark marks on its side.
