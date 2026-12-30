@@ -16,6 +16,16 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-29
+**Third build of the day: every game checked from top to bottom:**
+- **Driftport:** the Build, Rooms and Furniture menus open properly. Before, you couldn't pick anything from them. Guards stop fights instead of joining in, people heal, miserable crew walk out, and boarders cut through walls.
+- **Magic School Manager:** duels in the Dueling Hall really happen now. Scholars pay no tuition, sweethearts are remembered, and the bell no longer snatches your lunch.
+- **Lanternfall:** there's always a way through. The cave used to close up completely now and then. A finger held down at a shrine no longer wastes a flare, and closing the game mid-fall keeps your embers.
+- **Flail Street:** happier faces (the mouths were above the eyes), ten different shop windows, move pictures you can read, and a coin toss when it's a dead heat. The round pauses if you leave the window or lose a controller.
+- **Seedworlds:** permanent upgrades show how close you are to affording them.
+- **2 Million Fish:** friends can see your Cod Rocket, face shield and magnet.
+- **Pot Luck:** the crane can't hook a pot while its hook is still reeling in.
+- **Every game:** a crash or power cut while saving can't lose your progress any more.
+
 **2 Million Fish, a big update after a long playtest:**
 - **The claw is an arcade machine.** It follows where you look. Let it stop swinging, drop it, and a clean grab brings extra fish. Claw operators on your crew work real claws too.
 - **28 kinds of fish, 28 different fish,** and a giant museum aquarium to keep them all in.
