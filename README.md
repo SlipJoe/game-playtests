@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-30, thirteenth build** (version `2026.12.30` for every game). The links always give the **newest build**.
+**Current build: 2026-12-30, fourteenth build** (version `2026.12.30` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -16,6 +16,9 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-30
+**Fourteenth build of the day:**
+- **2 Million Fish**, **Pot Luck** and **Sinking Ship:** the comic-book pen strokes now stay on objects. Big floors, walls and ceilings are clean, apart from a few strokes near edges and corners.
+
 **Thirteenth build of the day:**
 - **Pot Luck** and **Sinking Ship:** if the game runs slowly and you never picked a Graphics setting, it lowers it by itself and tells you.
 
