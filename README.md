@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-30, eleventh build** (version `2026.12.30` for every game). The links always give the **newest build**.
+**Current build: 2026-12-30, twelfth build** (version `2026.12.30` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -16,6 +16,13 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-30
+**Twelfth build of the day. Faster fish, fuller rooms:**
+- **2 Million Fish:** runs faster on weaker PCs, most of all on Medium. If it still runs slowly and you never picked a Graphics setting, it lowers it by itself and tells you. The Packer has real gears.
+- **Pot Luck:** the cabin has a stove, an engine, washing and a rug, and the passage by the door has a sea chart and a badly stuffed fish. A proper chart on the bridge.
+- **Sinking Ship:** the hold carries a motor car, trunks, barrels and hams.
+- **Magic School Manager** and **Driftport:** every kind of room has its own floor and walls. Magic School has a new title picture.
+- **Lanternfall:** the cave walls change as you fall.
+
 **Eleventh build of the day. An art pass, and a prize from the seabed:**
 - **Pot Luck:** new achievement. Bring up all six oddments on the anchor and win a toilet seat to wear round your neck. The bridge's weather screen shows a coming storm as a row of bars.
 - **Sinking Ship:** the wheelhouse is painted white inside, so you can see the instruments. A proper oil lamp on the chart table.
