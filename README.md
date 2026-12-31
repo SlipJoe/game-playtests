@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-30, tenth build** (version `2026.12.30` for every game). The links always give the **newest build**.
+**Current build: 2026-12-30, eleventh build** (version `2026.12.30` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -16,6 +16,15 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-30
+**Eleventh build of the day. An art pass, and a prize from the seabed:**
+- **Pot Luck:** new achievement. Bring up all six oddments on the anchor and win a toilet seat to wear round your neck. The bridge's weather screen shows a coming storm as a row of bars.
+- **Sinking Ship:** the wheelhouse is painted white inside, so you can see the instruments. A proper oil lamp on the chart table.
+- **2 Million Fish:** the Crawler Digger has a grille, tail lamps, bumper and vents.
+- **Seedworlds:** towns light up on the night side as colonists arrive, and your solar arrays go round the planet. Messages no longer cover the shop.
+- **Flail Street:** fixed four roof signs that had lost most of their parts in the last two builds.
+- **Lanternfall** and **Driftport:** new title screens that show the game.
+- **Magic School Manager:** ten pieces of furniture redrawn.
+
 **Tenth build of the day. Kinder jumps, stranger seabed:**
 - **Pot Luck, Sinking Ship and 2 Million Fish:** a jump pressed a hair too early or too late now counts.
 - **Pot Luck:** the anchor doesn't always come up alone.
