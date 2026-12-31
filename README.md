@@ -2,7 +2,7 @@
 
 Early test builds of games in progress. Art and sound are works in progress. Click a link to download, unzip, and double-click the `.exe` inside. **Windows only** for now.
 
-**Current build: 2026-12-30, ninth build** (version `2026.12.30` for every game). The links always give the **newest build**.
+**Current build: 2026-12-30, tenth build** (version `2026.12.30` for every game). The links always give the **newest build**.
 
 | Game | What it is | Players | Download |
 |---|---|---|---|
@@ -16,6 +16,10 @@ Early test builds of games in progress. Art and sound are works in progress. Cli
 | **Seedworlds** | Idle terraforming: build up a planet, then launch to the next. | 1 | [Seedworlds.zip](https://github.com/SlipJoe/game-playtests/releases/latest/download/Seedworlds.zip) |
 
 ## What's new in 2026-12-30
+**Tenth build of the day. Kinder jumps, stranger seabed:**
+- **Pot Luck, Sinking Ship and 2 Million Fish:** a jump pressed a hair too early or too late now counts.
+- **Pot Luck:** the anchor doesn't always come up alone.
+
 **Ninth build of the day. New customers, smoother lines, a speed check:**
 - **Flail Street:** twelve kinds of customer, from grannies to dog walkers. They watch the winning tube guy, clap, tap their feet, check their watches and storm off steaming. Smooth outlines everywhere, and it runs faster.
 - **Magic School Manager:** proper writing desks, with different things on them in each kind of classroom.
